@@ -1,10 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="754" height="342" viewBox="0 0 377 171">
-<rect width="377" height="171" fill="#ffffff"/>
-<g fill="#111111" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.5" font-weight="400">
-<text x="8" y="25">Enter the plain text: THILAK</text>
-<text x="8" y="53">Enter the 3x3 key matrix:</text>
-<text x="8" y="81">1 2 1</text>
-<text x="8" y="109">2 4 2</text>
-<text x="8" y="137">2 2 1</text>
-<text x="8" y="165">Cipher text: PEIVQG</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="248" viewBox="0 0 620 248">
+<rect width="620" height="248" rx="12" fill="#111827"/>
+<g font-family="monospace" font-size="18" font-weight="400">
+<text x="32" y="46" fill="#f9fafb">Enter the plain text: THILAK</text>
+<text x="32" y="78" fill="#f9fafb">Enter the 3x3 key matrix:</text>
+<text x="32" y="110" fill="#f9fafb">1 2 1</text>
+<text x="32" y="142" fill="#f9fafb">2 4 2</text>
+<text x="32" y="174" fill="#f9fafb">2 2 1</text>
+<text x="32" y="206" fill="#f9fafb">Cipher text: PEIVQG</text>
+</g>
+</svg>
