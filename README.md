@@ -47,3 +47,9 @@ OUTPUT
 RESULT
 Thus, the C program to implement the Hill cipher substitution technique was executed successfully.
 ```
+
+## Sample output
+
+![Sample output](images/output.svg)
+
+*Illustrative sample run; the supplied PDF did not include an output screenshot.*
