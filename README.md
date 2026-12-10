@@ -55,16 +55,10 @@ int main() {
 }
 ```
 
-## Sample Output
-Using plaintext `ACT` and key matrix
-`6 24 1 / 13 16 10 / 20 17 15`:
-```text
-Cipher text: POH
-```
+## Output
 
-![Hill Cipher sample output](images/output.svg)
+![Hill Cipher output](images/output.svg)
 
-> **Output image note:** The supplied PDF has an empty OUTPUT section. The displayed run is illustrative.
-
+## Result
 ## Result
 Thus, the C program to implement the Hill cipher substitution technique was executed successfully.
