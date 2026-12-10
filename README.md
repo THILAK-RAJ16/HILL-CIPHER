@@ -60,5 +60,4 @@ int main() {
 ![Hill Cipher output](images/output.svg)
 
 ## Result
-## Result
 Thus, the C program to implement the Hill cipher substitution technique was executed successfully.
